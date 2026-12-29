@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rock Paper Scissors</title>
+  <link rel="icon" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header>
+    <h1>Rock Paper Scissors</h1>
+    <nav><a href="pages/about.html">How to play</a></nav>
+  </header>
+  <main>
+    <section class="arena" aria-label="Game">
+      <div class="score">
+        <p>You <strong id="player-score">0</strong></p>
+        <p>Computer <strong id="computer-score">0</strong></p>
+      </div>
+      <div class="hands">
+        <span id="player-hand" class="hand">✊</span>
+        <span id="computer-hand" class="hand mirror">✊</span>
+      </div>
+      <p id="message" aria-live="polite">First to 3 wins. Pick your move.</p>
+      <div id="choices" class="choices"></div>
+      <div class="controls">
+        <button id="new-match" type="button">New match</button>
+        <button id="sound" type="button">Sound: on</button>
+      </div>
+    </section>
+    <aside>
+      <h2>Your record</h2>
+      <p id="stats"></p>
+      <ol id="history"></ol>
+      <button id="clear" type="button">Clear record</button>
+    </aside>
+  </main>
+  <footer><p>Web development college project</p></footer>
+  <script src="js/storage.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
