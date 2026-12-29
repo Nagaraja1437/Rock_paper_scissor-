@@ -1,0 +1,11 @@
+/* Mobile-first: base styles fit 375px, these add to larger screens */
+@media (min-width: 48rem) {
+  h1 { font-size: 2.2rem; }
+  .arena, aside, article { padding: 2rem; }
+  .hand { font-size: 7rem; }
+  main:has(aside) { grid-template-columns: 2fr 1fr; align-items: start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shake { animation: none; }
+  button { transition: none; }
+}
